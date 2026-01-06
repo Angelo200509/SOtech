@@ -1,0 +1,174 @@
+/* ===== ESTILOS GENERALES ===== */
+body {
+    margin: 0;
+    padding: 0;
+    background: #0a0a0a;
+    font-family: Arial, sans-serif;
+    color: #ffffff;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background: #111;
+    border-bottom: 2px solid #ffffff;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #ffffff;
+    text-shadow: 0 0 6px #ffffff;
+}
+
+.nav-right a {
+    margin: 0 10px;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    text-shadow: 0 0 4px #ffffff;
+}
+
+.nav-right a:hover {
+    color: #ffffff;
+}
+
+/* ===== HERO ===== */
+.hero {
+    height: 200px;
+    background: #1a1a1a;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.titulo {
+    font-size: 32px;
+    color: #ffffff;
+    text-shadow: 0 0 10px #ffffff;
+}
+
+.subtitulo {
+    font-size: 14px;
+    margin-top: 8px;
+    color: #dddddd;
+}
+
+/* ===== PRODUCTOS ===== */
+.productos-section {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.titulo-productos {
+    font-size: 26px;
+    margin-bottom: 20px;
+    color: #ffffff;
+    text-shadow: 0 0 8px #ffffff;
+}
+
+.productos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    padding: 0 20px;
+}
+
+/* ===== TARJETAS ===== */
+.card-producto {
+    background: #111;
+    border: 1px solid #ffffff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 0 8px rgba(255,255,255,0.3);
+}
+
+.card-producto h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+    color: #ffffff;
+    text-shadow: 0 0 5px #ffffff;
+}
+
+.card-producto p {
+    font-size: 13px;
+    color: #dddddd;
+}
+
+.precio {
+    display: block;
+    margin: 10px 0;
+    font-weight: bold;
+    color: #ffffff;
+    text-shadow: 0 0 6px #ffffff;
+}
+
+/* ===== BOTONES ===== */
+button {
+    padding: 10px 18px;
+    background: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #000;
+    box-shadow: 0 0 8px #ffffff;
+}
+
+button:hover {
+    background: #f2f2f2;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 600px) {
+    .titulo {
+        font-size: 24px;
+    }
+
+    .titulo-productos {
+        font-size: 22px;
+    }
+}
+
+/* Pestañas flotantes de redes sociales */
+.social-tabs{
+    position:fixed;
+    left:10px;
+    top:50%;
+    transform:translateY(-50%);
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+    z-index:9999;
+}
+.social-tabs a{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    width:48px;
+    height:48px;
+    background:#222;
+    color:#fff;
+    text-decoration:none;
+    border-radius:8px;
+    padding:8px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.4);
+    transition:width .18s ease, background .18s ease;
+    overflow:hidden;
+    white-space:nowrap;
+}
+.social-tabs a span.label{display:none;font-weight:700}
+.social-tabs a:hover{width:160px;background:#111}
+.social-tabs a:hover span.label{display:inline}
+.social-tabs a .icon{font-size:20px}
+.social-tabs a.whatsapp{background:#25D366}
+.social-tabs a.facebook{background:#1877F2}
+.social-tabs a.instagram{background:linear-gradient(45deg,#feda75,#d62976)}
+.social-tabs a.twitter{background:#1DA1F2}
+.social-tabs a.email{background:#6c757d}
+.social-tabs a.linkedin{background:#0077b5}
